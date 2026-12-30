@@ -1,6 +1,6 @@
 # Week 1 evidence
 
-Name: Ozan | Exact Unity version: 6000.3.26f1 LTS | Repository: https://github.com | Current stage: Stages 0–5 complete (17/17 EditMode tests passing)
+Name: Avdel| Exact Unity version: 6000.3.26f1 LTS | Repository: https://github.com | Current stage: Stages 0–5 complete (17/17 EditMode tests passing)
 
 ## Initial prediction
 
