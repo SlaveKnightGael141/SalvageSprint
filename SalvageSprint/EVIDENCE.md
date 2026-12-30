@@ -45,4 +45,4 @@ One question about NPC behaviour:
 ## Sources & assistance
 
 - Course starter repository (`gp26-ai-salvage-sprint-starter`) and Unity `NavMeshAgent` documentation.
-- Used an AI assistant for help understanding C# syntax, structuring the Stage 2–4 rules in `DecisionPolicy.cs`, and organizing checkpoint notes.
+- Used an AI assistant on structuring the Stage 2–4 rules in `DecisionPolicy.cs`, and organizing checkpoint notes.
